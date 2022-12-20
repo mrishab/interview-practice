@@ -1,70 +1,33 @@
-# Getting Started with Create React App
+# Interview Question for Senior Fullstack Engineering role at Super (aka SnapCommerce)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+_Interviewer: Keith Qu_
 
-## Available Scripts
+_Date: December 19th, 2022 T 09:49 AM PST_
 
-In the project directory, you can run:
+Create the necessary React components to display a list of hotels. The hotels should be retrieved from the following API endpoint:
 
-### `npm start`
+```http
+POST https://experimentation-staging.snaptravel.com/interview/hotels
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Payload structure:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```json
+{
+  "city": "city_string_input",
+  "checkin": "checkin_string_input",
+  "checkout": "checkout_string_input",
+  "provider": "snaptravel"
+}
+```
 
-### `npm test`
+"City" should be search terms (you don't need to create a search input for this exercise, just hard code a city)
+Dates can be hard-coded or set to defaults for this step
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Include a button next to each hotel that when clicked, will call a function to book the hotel (for the purposes of this exercise, just display an alert saying "You've successfully booked this hotel). For hotels, show their name, number of reviews, stars, city, and price.
+Once finished, provide filters for the amenities returned from the API call. To elaborate, you should be displaying filters based on the available amenities from the returned hotels.
 
-### `npm run build`
+You should make each filter clickable, allowing the user to filter the hotels based on the amenity/amenities selected.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+For example, all the amenities could be selected by default, but if the user clicks on "wi-fi", it'll remove all the hotels with the "wi-fi" amenity.
+rmy-ihxb-mnu
